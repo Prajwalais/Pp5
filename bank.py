@@ -10,3 +10,12 @@ deposit_amount = float(input("Enter Deposit Amount: ₹"))
 new_balance = initial_balance + deposit_amount
 
 print(f"New Balance after deposit: ₹{new_balance:.2f}")
+
+
+
+# Ask for withdrawal amount
+withdraw_amount = float(input("Enter Withdraw Amount: ₹"))
+
+# Calculate final balance
+final_balance = new_balance - withdraw_amount
+print(f"Final Balance: ₹{final_balance:.2f}")
